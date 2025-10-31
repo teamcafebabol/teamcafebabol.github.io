@@ -1,0 +1,30 @@
+{
+  "files": {
+    "main.css": "/static/css/main.e6c13ad2.css",
+    "main.js": "/static/js/main.8a9420e2.js",
+    "static/media/logo3.svg": "/static/media/logo3.f56d1499d3ba95357d1dbc1183a5e4ff.svg",
+    "static/media/matcha.svg": "/static/media/matcha.9b384dcd397cb44fc4204d9f347e83c8.svg",
+    "static/media/kebab.svg": "/static/media/kebab.97a9fdbaa50cbc92713c2526bef785e6.svg",
+    "static/media/icy.svg": "/static/media/icy.a405607fec293a7d895c498495957292.svg",
+    "static/media/tea.svg": "/static/media/tea.c68413f1317e58356d7389d054ec6a0b.svg",
+    "static/media/close.svg": "/static/media/close.78496eaca12258bdf29f4e8df7d42f08.svg",
+    "static/media/open.svg": "/static/media/open.705c6cbe9cedd7d4469f66872445f18f.svg",
+    "static/media/l-meal.svg": "/static/media/l-meal.959c44b0d6ca980c520f38e24c92c5c7.svg",
+    "static/media/hot-drink.svg": "/static/media/hot-drink.7a1af7c4dc67f801224019891e5f8b85.svg",
+    "static/media/brewing.svg": "/static/media/brewing.96c84737db6809bdfcf31ad2200c0474.svg",
+    "static/media/game.svg": "/static/media/game.d6b97d5b6b6062686f834ef961d9ccb3.svg",
+    "static/media/cocktail.svg": "/static/media/cocktail.761690d1c751ab82a9ab9e1d954fc9c1.svg",
+    "static/media/meal.svg": "/static/media/meal.3e212aa48946371ab39a9f87948dc462.svg",
+    "static/media/croissant.svg": "/static/media/croissant.ce0a6276df94a89e944964f4ed02f7a7.svg",
+    "static/media/h-coffee.svg": "/static/media/h-coffee.78973b469d0607c2817701f72e5aa4a8.svg",
+    "static/media/iced_coffee.svg": "/static/media/iced_coffee.b07b958ad8a166837fe2abf911b8d401.svg",
+    "static/media/breakfast1.svg": "/static/media/breakfast1.53faf8601c9eabd6db87a63c660a3ef7.svg",
+    "index.html": "/index.html",
+    "main.e6c13ad2.css.map": "/static/css/main.e6c13ad2.css.map",
+    "main.8a9420e2.js.map": "/static/js/main.8a9420e2.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.8a9420e2.js"
+  ]
+}
